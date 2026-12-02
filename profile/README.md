@@ -1,35 +1,52 @@
-# OWEmb Technologies
+<br>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/owemb-horizontal-inverse.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/owemb-horizontal-standard.svg">
+    <img src="assets/owemb-horizontal-standard.svg" alt="OWEmb Technologies" width="360">
+  </picture>
+</div>
+<br>
 
-> _Engineering Practice_
+#
 
-OWEmb Technologies is an engineering practice founded by [Christian OWONO PETHER](https://www.linkedin.com/in/christian-owono-pether).
+<br>
+<p align="center">
+  <strong>Engineering practice for embedded, connected, and cloud-enabled systems.</strong>
+</p>
+<br>
 
-We engineer technology platforms that stand the test of time.
+Founded by [Christian OWONO PETHER](https://www.linkedin.com/in/christian-owono-pether),
+OWEmb Technologies helps organizations architect, build, and industrialize
+technology platforms engineered for reliability, security, and long-term
+maintainability.
 
-Our mission is to help organizations architect, build and industrialize embedded, connected and cloud-enabled systems that are reliable, secure and maintainable by design.
+## What we engineer
 
-This organization hosts the engineering work of OWEmb Technologies, including reusable libraries, reference architectures, embedded platforms, tooling and open-source initiatives developed to support production-grade systems.
+- **Platform architecture** for systems designed to evolve throughout their lifecycle.
+- **Embedded and edge systems** spanning firmware, embedded Linux, and real-time operating systems.
+- **IoT and connected platforms** for secure device connectivity, communication, and system integration.
+- **Cloud and backend engineering** for reliable services, distributed systems, and digital platforms.
+- **DevSecOps and CI/CD** for secure, reproducible builds, automated verification, and deployment.
 
-## Focus Areas
+## Engineering principles
 
-* Platform Architecture
-* Embedded Systems & Embedded Linux
-* RTOS & Edge Computing
-* IoT & Connected Platforms
-* Cloud & Backend Engineering
-* DevSecOps & CI/CD
-* Open Source Engineering
+- Start with architecture and design for longevity.
+- Build in security from the first technical decisions.
+- Keep systems simple to operate and maintain.
+- Validate engineering decisions through testing and measurable evidence.
+- Automate repeatable work wherever possible.
 
-## Engineering Principles
+## Engineering work on GitHub
 
-* Architecture before implementation
-* Design for longevity
-* Security by design
-* Simplicity over complexity
-* Automation wherever possible
-* Build to last
+This organization hosts reusable libraries, reference architectures, embedded platforms, engineering standards, tooling, and open-source projects developed to support production-grade systems.
 
-##
+## Contact
 
-* **Website:** <https://owemb.tech>
-* **Contact:** [contact@owemb.tech](mailto:contact@owemb.tech)
+[owemb.tech](https://owemb.tech) · [contact@owemb.tech](mailto:contact@owemb.tech)
+
+<br>
+<p align="center">
+  <strong>OWEmb Technologies </strong> <br>
+<i>Engineering for what systems become.</i></br>
+</p>
