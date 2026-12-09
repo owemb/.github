@@ -1,10 +1,11 @@
 <br>
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/owemb-horizontal-inverse.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/owemb-horizontal-standard.svg">
-    <img src="assets/owemb-horizontal-standard.svg" alt="OWEmb Technologies" width="360">
-  </picture>
+  <a href="assets/owemb-horizontal-black.png#gh-light-mode-only">
+    <img src="assets/owemb-horizontal-black.png" alt="OWEmb Technologies" width="360">
+  </a>
+  <a href="assets/owemb-horizontal-white.png#gh-dark-mode-only">
+    <img src="assets/owemb-horizontal-white.png" alt="OWEmb Technologies" width="360">
+  </a>
 </div>
 <br>
 
